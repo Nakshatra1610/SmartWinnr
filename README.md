@@ -219,5 +219,4 @@ Feel free to submit issues and enhancement requests!
 ISC
 
 ## Author
-
-Built with ❤️ using the MERN stack
+Nakshatra Raghuvanshi
